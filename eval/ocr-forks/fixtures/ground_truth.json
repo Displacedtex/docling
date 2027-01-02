@@ -1,0 +1,831 @@
+{
+  "schema_version": "1.0",
+  "description": "Clean-room synthetic AEC drawing sheets for title-block OCR evaluation",
+  "count": 16,
+  "sheets": [
+    {
+      "sheet_id": "sheet_01",
+      "full_image": "sheets/sheet_01.png",
+      "crop_image": "crops/sheet_01_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "A1.01",
+      "revision": "3",
+      "sheet_title": "FIRST FLOOR PLAN",
+      "project_name": "CIVIC LIBRARY ANNEX",
+      "layout": "right_strip",
+      "delta_style": "triangle",
+      "conditions": [
+        "clean",
+        "aia_dotted",
+        "numeric_rev",
+        "rev_table",
+        "delta_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "1",
+          "date": "2026-01-10",
+          "description": "PERMIT SET"
+        },
+        {
+          "rev": "2",
+          "date": "2026-02-18",
+          "description": "ADDENDUM 1"
+        },
+        {
+          "rev": "3",
+          "date": "2026-03-14",
+          "description": "RFI-014 DOOR SWING"
+        }
+      ],
+      "full_sha256": "bc3b256711f9bc03eb74993c2cee124d91ca41e95a299865f914c674127032b6",
+      "crop_sha256": "bf39d0c24d16f9c3c8177bc135d10ebc7c5a17656c25d32216e26590a866715f"
+    },
+    {
+      "sheet_id": "sheet_02",
+      "full_image": "sheets/sheet_02.png",
+      "crop_image": "crops/sheet_02_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "S2.04",
+      "revision": "B",
+      "sheet_title": "ROOF FRAMING PLAN",
+      "project_name": "HARBOR TRANSIT DEPOT",
+      "layout": "right_strip",
+      "delta_style": "triangle",
+      "conditions": [
+        "clean",
+        "aia_dotted",
+        "alpha_rev",
+        "rev_table",
+        "delta_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "A",
+          "date": "2026-02-01",
+          "description": "ISSUED FOR BID"
+        },
+        {
+          "rev": "B",
+          "date": "2026-04-02",
+          "description": "BEAM SIZES UPDATED"
+        }
+      ],
+      "full_sha256": "f49d39c50bf6df65e1f27dd713c6251ca1889aea4ed97031c98094eba1fa611c",
+      "crop_sha256": "889c470ad55fae7c82d3b0db8e3f0434da31b73c1d7b865601f1428ac410a86d"
+    },
+    {
+      "sheet_id": "sheet_03",
+      "full_image": "sheets/sheet_03.png",
+      "crop_image": "crops/sheet_03_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1240,
+        1210,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.5636,
+        0.7806,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "M-105",
+      "revision": "2",
+      "sheet_title": "HVAC DUCTWORK LEVEL 2",
+      "project_name": "OAKRIDGE CLINIC EXPANSION",
+      "layout": "bottom_right",
+      "delta_style": "triangle",
+      "conditions": [
+        "clean",
+        "hyphenated",
+        "numeric_rev",
+        "rev_table",
+        "delta_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "0",
+          "date": "2026-03-01",
+          "description": "ISSUED FOR CONSTRUCTION"
+        },
+        {
+          "rev": "1",
+          "date": "2026-04-05",
+          "description": "RTU CURB COORD"
+        },
+        {
+          "rev": "2",
+          "date": "2026-05-11",
+          "description": "DIFFUSER SCHEDULE"
+        }
+      ],
+      "full_sha256": "5624bd6f86590301d47a78e2598e0645c4bfff4e46edf703e70ff202f91604b5",
+      "crop_sha256": "0ac0ecd2b9255c2071adda36ef71bd0dfec8a68ae804b39a6b8bab34f17404fb"
+    },
+    {
+      "sheet_id": "sheet_04",
+      "full_image": "sheets/sheet_04.png",
+      "crop_image": "crops/sheet_04_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1240,
+        1210,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.5636,
+        0.7806,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "E4.02",
+      "revision": "C",
+      "sheet_title": "ONE-LINE RISER DIAGRAM",
+      "project_name": "MUNICIPAL WATER STATION",
+      "layout": "bottom_right",
+      "delta_style": "tight_triangle",
+      "conditions": [
+        "clean",
+        "aia_dotted",
+        "alpha_rev",
+        "rev_table",
+        "tight_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "A",
+          "date": "2026-04-12",
+          "description": "PRELIMINARY"
+        },
+        {
+          "rev": "B",
+          "date": "2026-05-20",
+          "description": "PANEL SCHEDULES"
+        },
+        {
+          "rev": "C",
+          "date": "2026-06-19",
+          "description": "GENERATOR FEEDER"
+        }
+      ],
+      "full_sha256": "1df230a44e239dfc9a3f37ba89ae9fbf86768bba9d33672ee60ed20d242778f4",
+      "crop_sha256": "fe555f6b72ec1da13118490356c001593fa9299efd62ed1caca4fcf95193a1dd"
+    },
+    {
+      "sheet_id": "sheet_05",
+      "full_image": "sheets/sheet_05.png",
+      "crop_image": "crops/sheet_05_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        40,
+        1300,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.0182,
+        0.8387,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "C-101",
+      "revision": "0",
+      "sheet_title": "SITE GRADING AND DRAINAGE",
+      "project_name": "WESTSIDE PARK PAVILION",
+      "layout": "bottom_strip",
+      "delta_style": "plain",
+      "conditions": [
+        "clean",
+        "hyphenated",
+        "zero_rev",
+        "rev_table",
+        "plain_rev"
+      ],
+      "revisions": [
+        {
+          "rev": "0",
+          "date": "2026-02-25",
+          "description": "ISSUED FOR PERMIT"
+        }
+      ],
+      "full_sha256": "6b7e3897dfdb57bae81024b2767aba8b18387940d2266d84f4b0d843f26a6c7c",
+      "crop_sha256": "ae4ac01e73258455cbabc7e52e208fff7f3d044a87a52ee2eda0ad292e743d3f"
+    },
+    {
+      "sheet_id": "sheet_06",
+      "full_image": "sheets/sheet_06.png",
+      "crop_image": "crops/sheet_06_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "FP-102",
+      "revision": "4",
+      "sheet_title": "SPRINKLER ZONE LAYOUT",
+      "project_name": "RIVERFRONT ARCHIVE",
+      "layout": "right_strip",
+      "delta_style": "tight_triangle",
+      "conditions": [
+        "clean",
+        "multi_letter_prefix",
+        "numeric_rev",
+        "rev_table",
+        "tight_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "1",
+          "date": "2026-03-10",
+          "description": "PERMIT"
+        },
+        {
+          "rev": "2",
+          "date": "2026-04-22",
+          "description": "HYDRAULIC CALC"
+        },
+        {
+          "rev": "3",
+          "date": "2026-06-01",
+          "description": "RISER ROOM"
+        },
+        {
+          "rev": "4",
+          "date": "2026-07-08",
+          "description": "HEAD SPACING"
+        }
+      ],
+      "full_sha256": "fd5c10260aeb84999bd0f2d46a9ce3d34d3c6c7ac37262cf37789a22bf180e7a",
+      "crop_sha256": "db5183578036ae60c74db730d756f5bf2d92bc49ae0082642f0badaa66c3b96d"
+    },
+    {
+      "sheet_id": "sheet_07",
+      "full_image": "sheets/sheet_07.png",
+      "crop_image": "crops/sheet_07_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "AD1.02",
+      "revision": "D",
+      "sheet_title": "DEMOLITION PLAN LEVEL 1",
+      "project_name": "OLD TOWN COURTHOUSE",
+      "layout": "right_strip",
+      "delta_style": "triangle",
+      "conditions": [
+        "clean",
+        "subdiscipline",
+        "alpha_rev",
+        "rev_table",
+        "delta_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "A",
+          "date": "2026-05-01",
+          "description": "DD ISSUE"
+        },
+        {
+          "rev": "B",
+          "date": "2026-06-10",
+          "description": "CD ISSUE"
+        },
+        {
+          "rev": "C",
+          "date": "2026-07-19",
+          "description": "PERMIT COMMENTS"
+        },
+        {
+          "rev": "D",
+          "date": "2026-08-15",
+          "description": "PARTITION DEMO"
+        }
+      ],
+      "full_sha256": "6cd11ea9b1c22b811888aca7682dacbe9fe2517bbad2e32669a27034d959966b",
+      "crop_sha256": "ee1298c50b8f72e79ba69c80856b1b985453cb2fef8b6999c0f9c36e92889ee2"
+    },
+    {
+      "sheet_id": "sheet_08",
+      "full_image": "sheets/sheet_08.png",
+      "crop_image": "crops/sheet_08_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        40,
+        1300,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.0182,
+        0.8387,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "P-001",
+      "revision": "R2",
+      "sheet_title": "PLUMBING SCHEDULES AND NOTES",
+      "project_name": "EASTBROOK FIRE HOUSE",
+      "layout": "bottom_strip",
+      "delta_style": "badge",
+      "conditions": [
+        "clean",
+        "hyphenated",
+        "alphanum_rev",
+        "rev_table",
+        "badge_rev"
+      ],
+      "revisions": [
+        {
+          "rev": "R0",
+          "date": "2026-03-12",
+          "description": "BID SET"
+        },
+        {
+          "rev": "R1",
+          "date": "2026-04-18",
+          "description": "FIXTURE UPDATE"
+        },
+        {
+          "rev": "R2",
+          "date": "2026-05-30",
+          "description": "GREASE TRAP"
+        }
+      ],
+      "full_sha256": "54596c19fdfa86745fa1764c0845fe8349d1e5cb802d3580524e899accbfa9fc",
+      "crop_sha256": "5a9e5ecf106fa969823327ef465163e81409e255258c87fc6c75883673397116"
+    },
+    {
+      "sheet_id": "sheet_09",
+      "full_image": "sheets/sheet_09.png",
+      "crop_image": "crops/sheet_09_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1940,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.8818,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "A2.10A",
+      "revision": "5",
+      "sheet_title": "EXTERIOR ELEVATIONS NORTH",
+      "project_name": "MEADOWBROOK SCHOOL",
+      "layout": "rotated_90_ccw",
+      "delta_style": "triangle",
+      "conditions": [
+        "rotated_title_block",
+        "alphanum_sheet",
+        "numeric_rev",
+        "rev_table",
+        "delta_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "3",
+          "date": "2026-07-01",
+          "description": "WINDOW SCHEDULE"
+        },
+        {
+          "rev": "4",
+          "date": "2026-08-03",
+          "description": "PARAPET HEIGHT"
+        },
+        {
+          "rev": "5",
+          "date": "2026-09-04",
+          "description": "LOUVER DETAIL"
+        }
+      ],
+      "full_sha256": "a6991c9f58cf051ab317182d0b4ce55e40d6e5781b0b557f00d8dba342e7e6b2",
+      "crop_sha256": "79a2f11b1a4db2f9ddf63e9f743ac536eb29c9530c6f9489797a1f4875f9b323"
+    },
+    {
+      "sheet_id": "sheet_10",
+      "full_image": "sheets/sheet_10.png",
+      "crop_image": "crops/sheet_10_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1940,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.8818,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "S-302.1",
+      "revision": "A",
+      "sheet_title": "FOUNDATION WALL SECTIONS",
+      "project_name": "CENTRAL PUMP FACILITY",
+      "layout": "rotated_90_ccw",
+      "delta_style": "triangle",
+      "conditions": [
+        "rotated_title_block",
+        "hyphen_dotted",
+        "alpha_rev",
+        "rev_table",
+        "delta_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "A",
+          "date": "2026-04-27",
+          "description": "FOOTING STEP REVISED"
+        }
+      ],
+      "full_sha256": "9a9072c79bfa54e9ede3a0e2987f28e083a2118e211116193f08bb6a2018a014",
+      "crop_sha256": "ecc2025f250a11b15799c5b3f761f3bf2f19d551ca78ad1b0c8fdd6984745711"
+    },
+    {
+      "sheet_id": "sheet_11",
+      "full_image": "sheets/sheet_11.png",
+      "crop_image": "crops/sheet_11_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "G0.00",
+      "revision": "1",
+      "sheet_title": "COVER SHEET AND INDEX",
+      "project_name": "NORTHWAY COMMUNITY HALL",
+      "layout": "right_strip",
+      "delta_style": "triangle",
+      "conditions": [
+        "small_text",
+        "aia_dotted",
+        "numeric_rev",
+        "rev_table",
+        "delta_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "0",
+          "date": "2026-05-01",
+          "description": "PERMIT"
+        },
+        {
+          "rev": "1",
+          "date": "2026-06-05",
+          "description": "SHEET INDEX UPDATE"
+        }
+      ],
+      "full_sha256": "2a6b643398a148667c99d51c3e9ac41e96977b033ad9d45c97d5328b31214c23",
+      "crop_sha256": "84641773686bac89b227e0311224b291d191b4acac9fdf74a593d7f82802f3e2"
+    },
+    {
+      "sheet_id": "sheet_12",
+      "full_image": "sheets/sheet_12.png",
+      "crop_image": "crops/sheet_12_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1240,
+        1210,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.5636,
+        0.7806,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "ID-204",
+      "revision": "E",
+      "sheet_title": "INTERIOR FINISH PLAN",
+      "project_name": "CIVIC LIBRARY ANNEX",
+      "layout": "bottom_right",
+      "delta_style": "tight_triangle",
+      "conditions": [
+        "small_text",
+        "hyphenated",
+        "alpha_rev",
+        "rev_table",
+        "tight_triangle"
+      ],
+      "revisions": [
+        {
+          "rev": "C",
+          "date": "2026-08-01",
+          "description": "FLOORING SPEC"
+        },
+        {
+          "rev": "D",
+          "date": "2026-09-10",
+          "description": "MILLWORK ELEV"
+        },
+        {
+          "rev": "E",
+          "date": "2026-10-12",
+          "description": "ACOUSTIC BAFFLES"
+        }
+      ],
+      "full_sha256": "e316643f8f372b14fd9ed9fc8d605108d36bd1d6d06f621b5badbfb9a0f8a988",
+      "crop_sha256": "d27bb25ee6fbb96fe285731996af7f369beb1cd07ad9dca7cffba8274850c957"
+    },
+    {
+      "sheet_id": "sheet_13",
+      "full_image": "sheets/sheet_13.png",
+      "crop_image": "crops/sheet_13_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "L-104",
+      "revision": "2",
+      "sheet_title": "PLANTING AND IRRIGATION PLAN",
+      "project_name": "WESTSIDE PARK PAVILION",
+      "layout": "right_strip",
+      "delta_style": "triangle",
+      "conditions": [
+        "low_contrast",
+        "degraded",
+        "hyphenated",
+        "numeric_rev",
+        "rev_table"
+      ],
+      "revisions": [
+        {
+          "rev": "1",
+          "date": "2026-06-14",
+          "description": "TREE PROTECTION"
+        },
+        {
+          "rev": "2",
+          "date": "2026-07-22",
+          "description": "DRIP ZONE REVISED"
+        }
+      ],
+      "full_sha256": "5a02ff5fe6c79ce6ad9a5abe9d2164aacc2172ad72b6b35e84746ccbd8c9fef0",
+      "crop_sha256": "7355fa4cd0fa8feca20583a97b720aaf84d0d757615481338c62a577fdaf3008"
+    },
+    {
+      "sheet_id": "sheet_14",
+      "full_image": "sheets/sheet_14.png",
+      "crop_image": "crops/sheet_14_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "E1.08",
+      "revision": "6",
+      "sheet_title": "LIGHTING PLAN LEVEL 3",
+      "project_name": "OAKRIDGE CLINIC EXPANSION",
+      "layout": "right_strip",
+      "delta_style": "triangle",
+      "conditions": [
+        "noisy_skewed",
+        "degraded",
+        "aia_dotted",
+        "numeric_rev",
+        "rev_table"
+      ],
+      "revisions": [
+        {
+          "rev": "4",
+          "date": "2026-09-02",
+          "description": "FIXTURE TYPE F2"
+        },
+        {
+          "rev": "5",
+          "date": "2026-10-08",
+          "description": "EMERG CIRCUITS"
+        },
+        {
+          "rev": "6",
+          "date": "2026-11-03",
+          "description": "DAYLIGHT SENSORS"
+        }
+      ],
+      "full_sha256": "99737eb06860dcbed2c70c841741603fc51abaafe202af02c41294c6a63475da",
+      "crop_sha256": "c02c9ec4a8c6e5e99013e055c2e250e45cfa5b0c79763cd984b8885cf26c8ffb"
+    },
+    {
+      "sheet_id": "sheet_15",
+      "full_image": "sheets/sheet_15.png",
+      "crop_image": "crops/sheet_15_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1240,
+        1210,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.5636,
+        0.7806,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "S1.12",
+      "revision": "F",
+      "sheet_title": "SHEAR WALL DETAILS",
+      "project_name": "HARBOR TRANSIT DEPOT",
+      "layout": "bottom_right",
+      "delta_style": "triangle",
+      "conditions": [
+        "jpeg_shadow",
+        "degraded",
+        "aia_dotted",
+        "alpha_rev",
+        "rev_table"
+      ],
+      "revisions": [
+        {
+          "rev": "D",
+          "date": "2026-09-19",
+          "description": "ANCHOR BOLTS"
+        },
+        {
+          "rev": "E",
+          "date": "2026-10-21",
+          "description": "BOUNDARY REBAR"
+        },
+        {
+          "rev": "F",
+          "date": "2026-11-18",
+          "description": "HOLD-DOWN PLATE"
+        }
+      ],
+      "full_sha256": "69d0ae794586c8dde47d3b2ee6cd3287b08ca8cb6389f8adedd580fa59b8cb04",
+      "crop_sha256": "5bc2235ae97ffc8be114ab9031d08fe13478ba4343855333f4cf3aa4ff8206e6"
+    },
+    {
+      "sheet_id": "sheet_16",
+      "full_image": "sheets/sheet_16.png",
+      "crop_image": "crops/sheet_16_tb.png",
+      "image_size": [
+        2200,
+        1550
+      ],
+      "title_block_bbox_px": [
+        1730,
+        40,
+        2160,
+        1510
+      ],
+      "title_block_bbox_norm": [
+        0.7864,
+        0.0258,
+        0.9818,
+        0.9742
+      ],
+      "sheet_number": "A5.03",
+      "revision": "7",
+      "sheet_title": "WALL SECTIONS AND DETAILS",
+      "project_name": "RIVERFRONT ARCHIVE",
+      "layout": "right_strip",
+      "delta_style": "triangle",
+      "conditions": [
+        "low_contrast",
+        "small_text",
+        "degraded",
+        "aia_dotted",
+        "numeric_rev",
+        "rev_table"
+      ],
+      "revisions": [
+        {
+          "rev": "5",
+          "date": "2026-10-01",
+          "description": "VAPOR BARRIER"
+        },
+        {
+          "rev": "6",
+          "date": "2026-11-02",
+          "description": "FLASHING DETAIL"
+        },
+        {
+          "rev": "7",
+          "date": "2026-12-01",
+          "description": "ROOF DRAIN SUMP"
+        }
+      ],
+      "full_sha256": "057125180da46ead7866005b317a2328a34b61a98031c8e213a41c0549efc4d5",
+      "crop_sha256": "74974c617d0c4e00331756115659466237091e3f722551eb522d4a3ad69143c6"
+    }
+  ]
+}
